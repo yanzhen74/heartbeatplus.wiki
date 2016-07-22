@@ -41,7 +41,7 @@
 	* 其他或重量级、或轻量级的库
 
 #### 为什么是nanomsg？
-	显然，ZeroMq已经为作者带来足够的光环，而nanomsg是ZeroMq的c语言版，定位仅仅是msg，不是mq。对本项目而言，msg足矣。何况ZeroMq本身已经保证了断线重连等各种功能，与本项目不符。
+######显然，ZeroMq已经为作者带来足够的光环，而nanomsg是ZeroMq的c语言版，定位仅仅是msg，不是mq。对本项目而言，msg足矣。何况ZeroMq本身已经保证了断线重连等各种功能，与本项目不符。
 [nanomsg github](https://github.com/nanomsg/nanomsg)
 
 ### 2、项目组织
